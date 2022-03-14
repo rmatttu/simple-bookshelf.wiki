@@ -22,6 +22,7 @@ services:
       MYSQL_PASSWORD: secret
       MYSQL_ROOT_PASSWORD: secret
 
+  # using postgresql sample
   # db:
   #   # image: postgres:14.2-alpine
   #   image: postgres
