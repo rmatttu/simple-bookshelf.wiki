@@ -1,3 +1,17 @@
+# 起動オプションを編集
+
+プロジェクトルートに`Procfile`を作成
+
+```txt
+web: java -Dspring.profiles.active=heroku -Dserver.port=$PORT $JAVA_OPTS -jar build/libs/*.jar
+```
+
+```txt
+-Dspring.profiles.active=heroku
+```
+
+設定ファイルを切り替えることができた
+
 # postgres を接続
 
 [Heroku に Spring Boot アプリケーションをデプロイする | Heroku Dev Center](https://devcenter.heroku.com/ja/articles/deploying-spring-boot-apps-to-heroku)
