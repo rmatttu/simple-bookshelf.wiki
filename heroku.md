@@ -16,5 +16,6 @@ echo SPRING_DATASOURCE_PASSWORD
 
 `application.properties`に追記した
 
-72892b4dcba1a82ce81728306e68c1522096b2ed
+
+https://github.com/rmatttu/simple-bookshelf/commit/72892b4dcba1a82ce81728306e68c1522096b2ed
 
