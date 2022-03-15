@@ -1,3 +1,11 @@
+# Java バージョンを指定
+
+プロジェクトルートに`system.properties`を作成
+
+```
+java.runtime.version=17
+```
+
 # 起動オプションを編集
 
 プロジェクトルートに`Procfile`を作成
